@@ -1,0 +1,10 @@
+# Virtual environment
+venv/
+.env
+
+# Streamlit secrets (NEVER upload these!)
+.streamlit/secrets.toml
+
+# Python artifacts
+__pycache__/
+*.pyc
